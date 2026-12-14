@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airys</title>
+<meta name="description" content="Airys 的个人站点：自建服务与工具入口">
+<style>
+  :root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --line: #232a33;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #4c9aff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(1200px 600px at 50% -10%, #1b2735 0%, var(--bg) 60%);
+    color: var(--text);
+    font: 16px/1.7 -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+  .wrap { width: 100%; max-width: 720px; }
+  header { margin-bottom: 32px; }
+  .avatar {
+    width: 56px; height: 56px; border-radius: 50%;
+    background: linear-gradient(135deg, #4c9aff, #8b5cf6);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 22px; letter-spacing: .5px;
+    margin-bottom: 18px;
+  }
+  h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: .5px; }
+  .sub { color: var(--muted); margin: 0; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin: 28px 0;
+  }
+  a.card {
+    display: block;
+    padding: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--text);
+    transition: border-color .15s, transform .15s;
+  }
+  a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .card strong { display: block; font-size: 15px; margin-bottom: 4px; }
+  .card span { color: var(--muted); font-size: 13px; }
+  footer {
+    margin-top: 36px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="avatar">A</div>
+      <h1>Airys</h1>
+      <p class="sub">个人站点 · 自建服务入口</p>
+    </header>
+
+    <section class="grid">
+      <a class="card" href="#">
+        <strong>通知推送</strong>
+        <span>Gotify · 自建消息通道（部署中）</span>
+      </a>
+      <a class="card" href="#">
+        <strong>服务状态</strong>
+        <span>Uptime Kuma · 站点与接口监控（计划中）</span>
+      </a>
+      <a class="card" href="https://github.com/GensoukyoRe" rel="me">
+        <strong>GitHub</strong>
+        <span>@GensoukyoRe</span>
+      </a>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Airys</span>
+      <span>Static site on GitHub Pages</span>
+    </footer>
+  </main>
+</body>
+</html>
